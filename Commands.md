@@ -1,6 +1,6 @@
 
 ## Commands
-![Commands1](https://cdn.modrinth.com/data/cached_images/1a51084b188ac150761d17559d69b56d3ace0e46.png)![Commands 2](https://cdn.modrinth.com/data/cached_images/93935c3e3844d8a10912a6b5d0d9f2c68d8f848c.png)
+![Commands1](https://cdn.modrinth.com/data/cRG9zZ6Y/images/aa40c391872750f45540556dbe1aa07299b02001.png)
 
 - Yellow commands can be run by any player.
 - Light green commands can be run by clan members only.
@@ -37,5 +37,9 @@
 - /clan raccept <player> – Accept a player's request to join
 - /clan rdeny <player> – Deny a player's request to join
 
+### Clan Renaming (Leaders Only):
+- /clan rename <prefix> – Changes the clans prefix and its identifier. Supports Color Code.
+
 ### Admin (OP Only):
 - /clan reload – Reload the plugin configuration
+- /clan delete <clan_name> – Deletes the clan and its related data permanently.
